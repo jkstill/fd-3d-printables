@@ -27,8 +27,8 @@ Each row is one link from the thread:
 
 Tip: filter `link_type` to `model` to see only parts.
 
-The list is a snapshot from the date the files were last committed. Run the
-script (below) for an up-to-date copy.
+A GitHub Action reruns the script every Monday and commits the CSV and JSON
+if anything changed, so the list is at most about a week old.
 
 ## Using the script
 
