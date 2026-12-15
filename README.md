@@ -1,5 +1,7 @@
 # FD RX-7 3D Printables
 
+[![Refresh printables list](https://github.com/jkstill/fd-3d-printables/actions/workflows/refresh.yml/badge.svg)](https://github.com/jkstill/fd-3d-printables/actions/workflows/refresh.yml)
+
 A list of the 3D-printable parts shared in the RX7Club thread
 [Official FD 3d printing/scanning thread](https://www.rx7club.com/3rd-generation-specific-1993-2002-16/official-fd-3d-printing-scanning-thread-1168076/),
 plus the Python script that builds it.
